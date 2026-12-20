@@ -1,0 +1,118 @@
+<style>
+/* Финальный CTA: маршрут знакомства с платформой и форма. */
+.skb-contact,.skb-contact *{box-sizing:border-box}
+.skb-contact.contact-section{display:block;min-height:0;padding:72px 24px 86px;background:#fafafa;font:400 16px/1.5 Onest,Arial,sans-serif;scroll-margin-top:76px}
+.skb-contact-layout{position:relative;isolation:isolate;overflow:hidden;max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr .95fr;align-items:stretch;gap:clamp(28px,5vw,75px);padding:clamp(30px,4.2vw,58px);border-radius:28px;background:#191c21;color:#f8f9fc}
+.skb-contact-layout::before{content:'';position:absolute;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 2% 93%,#243c65 0%,transparent 55%),radial-gradient(circle at 74% -35%,#26364c 0%,transparent 52%);opacity:.85}
+.skb-contact-copy{display:flex;flex-direction:column;justify-content:center;min-width:0}
+.skb-contact-copy h2{margin:0;color:#f8f9fc;font:400 clamp(36px,4.15vw,56px)/1.07 'Roboto Serif',Georgia,serif;letter-spacing:-.043em;text-wrap:pretty}
+.skb-contact-copy h2 em{font-weight:400;color:#bed7ff}
+.skb-contact-copy>p{margin:19px 0 0;color:#b9c3d2;font-size:15px;line-height:1.55;max-width:410px}
+.skb-contact-copy .skb-contact-email{margin:30px 0 0;font-size:13px;color:#aab8c9;display:flex;flex-wrap:wrap;gap:5px 8px;align-items:center}
+.skb-contact-email a{color:#d7e6ff;text-decoration:underline;text-underline-offset:3px}
+.skb-contact .contact-form{align-self:center;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 12px;padding:clamp(23px,3vw,34px);border-radius:19px;background:#fff;color:#22252a;box-shadow:0 16px 65px #00000014}
+.skb-contact-form-heading{grid-column:1/-1;margin-bottom:4px}
+.skb-contact-form-heading h3{margin:0;font:400 clamp(24px,2.4vw,31px)/1.15 Onest,Arial,sans-serif;letter-spacing:-.04em;color:#20242a}
+.skb-contact-form-heading p{margin:7px 0 0;font:400 13px/1.4 Onest,Arial,sans-serif;color:#717983}
+.skb-contact .contact-field{display:grid;gap:6px;min-width:0;font:400 12px/1.3 Onest,Arial,sans-serif;color:#303844}
+.skb-contact .contact-field input{width:100%;min-width:0;min-height:47px;border:1px solid #dfe3e8;border-radius:9px;padding:10px 11px;background:#f8f9fa;color:#242b33;font:400 14px/1.3 Onest,Arial,sans-serif;outline-offset:2px;transition:border-color .2s,background .2s}
+.skb-contact .contact-field input::placeholder{color:#7590a0;font-size:12px}
+.skb-contact .contact-field input:focus{border-color:#548ce7;background:#fff}
+.skb-contact .contact-preferences{grid-column:1/-1;display:grid;gap:8px;margin:2px 0 0}
+.skb-contact .contact-preferences label{display:flex;align-items:center;gap:8px;min-height:25px;font:400 13px/1.25 Onest,Arial,sans-serif;cursor:pointer}
+.skb-contact .contact-preferences input{width:16px;height:16px;margin:0;accent-color:#305cb7;flex:none}
+.skb-contact .skb-contact-submit{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:51px;border:0;border-radius:10px;padding:12px 16px;background:#2e67ce;color:#fff;cursor:pointer;font:400 15px/1.2 Onest,Arial,sans-serif;transition:background .2s}
+.skb-contact .skb-contact-submit:hover{background:#2356b6}
+.skb-contact-submit span{font-size:21px;line-height:1;transition:transform .25s}
+.skb-contact-submit:hover span{transform:translateX(3px)}
+.skb-contact .contact-consent,.skb-contact .contact-status{grid-column:1/-1;margin:0;color:#717983;font:400 11px/1.45 Onest,Arial,sans-serif}
+.skb-contact .contact-status:empty{display:none}
+.skb-contact .contact-status:not(:empty){padding:9px 10px;background:#eaf2ff;border-radius:8px;color:#254f88}
+.skb-contact :focus-visible{outline:2px solid #77a6f5;outline-offset:3px}
+@media (max-width:900px){.skb-contact.contact-section{padding:55px 16px 65px}.skb-contact-layout{padding:30px 24px;gap:22px;grid-template-columns:1fr 1fr}.skb-contact-copy h2{font-size:36px}.skb-contact .contact-form{padding:22px;grid-template-columns:1fr;gap:12px}.skb-contact-copy>p{margin-top:14px}.skb-contact-form-heading p{font-size:12px}}
+@media (max-width:680px){.skb-contact.contact-section{padding:45px 16px 56px}.skb-contact-layout{padding:25px 16px 16px;border-radius:20px;grid-template-columns:1fr;gap:25px}.skb-contact-copy{padding:0 5px}.skb-contact-copy h2{font-size:34px}.skb-contact .contact-form{border-radius:15px;padding:18px 15px}.skb-contact .contact-field input{min-height:46px;font-size:16px}.skb-contact .skb-contact-submit{min-height:48px}}
+@media (prefers-reduced-motion:reduce){.skb-contact *,.skb-contact *::after{animation:none!important;transition:none!important}}
+</style>
+<section class="contact-section skb-contact" id="contacts" aria-labelledby="contact-title">
+  <div class="skb-contact-layout">
+    <div class="skb-contact-copy">
+      <h2 id="contact-title">Изучим ваши процессы <em>и поможем их упростить.</em></h2>
+      <p>Подберём удобное время и проведём встречу. Покажем работу сервисов на&nbsp;примере вашего бизнеса.</p>
+      <p class="skb-contact-email">Или напишите <a href="mailto:sales@skb-techno.ru">sales@skb-techno.ru</a></p>
+    </div>
+    <form class="contact-form" action="mailto:sales@skb-techno.ru" method="post" enctype="text/plain" aria-labelledby="skb-contact-form-title">
+      <div class="skb-contact-form-heading"><h3 id="skb-contact-form-title">Записаться на демо</h3><p>Оставьте телефон или email, чтобы мы могли связаться с вами.</p></div>
+      <label class="contact-field">
+        Имя
+        <input name="name" type="text" autocomplete="name" placeholder="Иван Иванов" maxlength="120" required>
+      </label>
+      <label class="contact-field">
+        Название компании
+        <input name="company" type="text" autocomplete="organization" placeholder="ООО «Строительство»" maxlength="120" required>
+      </label>
+      <label class="contact-field">
+        Телефон
+        <input name="phone" type="tel" autocomplete="tel" placeholder="+7 (000) 000-00-00" maxlength="32">
+      </label>
+      <label class="contact-field">
+        Email
+        <input name="email" type="email" autocomplete="email" placeholder="ivanivanov@mail.ru" maxlength="254">
+      </label>
+      <div class="contact-preferences" role="group" aria-label="Как с вами связаться">
+        <label><input type="checkbox" name="callback"> Позвоните мне</label>
+        <label><input type="checkbox" name="proposal"> Отправьте КП на&nbsp;почту</label>
+      </div>
+      <button class="skb-contact-submit" type="submit">Отправить контакты <span aria-hidden="true">→</span></button>
+      <p class="contact-consent">Нажимая кнопку «Отправить контакты», вы даёте согласие на&nbsp;обработку персональных данных в&nbsp;соответствии с&nbsp;политикой конфиденциальности.</p>
+      <p class="contact-status" role="status"></p>
+    </form>
+  </div>
+</section>
+<script>
+(() => {
+  const form = document.querySelector('.skb-contact .contact-form');
+  if (!form || form.dataset.initialized) return;
+  form.dataset.initialized = 'true';
+  const { name, company, phone, email, callback, proposal } = form.elements;
+  const status = form.querySelector('.contact-status');
+
+  form.addEventListener('input', () => {
+    phone.required = callback.checked;
+    email.required = proposal.checked;
+    name.setCustomValidity('');
+    company.setCustomValidity('');
+    phone.setCustomValidity('');
+    status.textContent = '';
+  });
+
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const phoneNumber = phone.value.trim();
+    const emailAddress = email.value.trim();
+    const phoneDigits = phoneNumber.replace(/\D/g, '');
+    name.setCustomValidity(name.value.trim() ? '' : 'Укажите имя.');
+    company.setCustomValidity(company.value.trim() ? '' : 'Укажите название компании.');
+
+    if (!phoneNumber && !emailAddress) {
+      phone.setCustomValidity('Укажите телефон или email.');
+    } else if (phoneNumber && (!/^\+?[\d\s().-]+$/.test(phoneNumber) || phoneDigits.length < 7 || phoneDigits.length > 15)) {
+      phone.setCustomValidity('Введите телефон с\u00a0кодом города или страны.');
+    }
+    if (!form.reportValidity()) return;
+
+    const lines = [
+      `Имя: ${name.value.trim()}`,
+      `Компания: ${company.value.trim()}`,
+    ];
+    if (phoneNumber) lines.push(`Телефон: ${phoneNumber}`);
+    if (emailAddress) lines.push(`Email: ${emailAddress}`);
+    if (callback.checked) lines.push('Позвоните мне');
+    if (proposal.checked) lines.push('Отправьте КП на почту');
+
+    const subject = encodeURIComponent('Заявка на демо СКБ Техно');
+    const body = encodeURIComponent(lines.join('\r\n'));
+    status.textContent = 'Проверьте черновик письма и отправьте его из\u00a0почтового приложения.';
+    window.location.href = `${form.action}?subject=${subject}&body=${body}`;
+  });
+})();
+</script>

@@ -1,0 +1,69 @@
+<style>
+/* FAQ — вопросы в одной колонке, связь с командой рядом. */
+.skb-faq,.skb-faq *{box-sizing:border-box}
+.skb-faq.faq-section{display:block;min-height:0;padding:72px 24px 96px;background:#fafafa;color:#181818;font:400 16px/1.5 Onest,Arial,sans-serif;scroll-margin-top:76px}
+.skb-faq-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:minmax(0,.84fr) minmax(0,1.6fr);gap:clamp(28px,6.5vw,96px);align-items:start}
+.skb-faq-side{display:flex;flex-direction:column;align-items:flex-start;gap:24px;padding-top:5px}
+.skb-faq-side h2{margin:0;color:#181818;font:400 clamp(36px,4.2vw,56px)/1.07 'Roboto Serif',Georgia,serif;letter-spacing:-.043em;text-wrap:pretty}
+.skb-faq-side h2 em{font-weight:400}
+.skb-faq-contact{display:flex;flex-direction:column;align-items:flex-start;gap:15px;margin-top:3px;max-width:290px}
+.skb-faq-contact p{margin:0;color:#646b76;font-size:15px;line-height:1.55}
+.skb-faq-link{display:inline-flex;align-items:center;justify-content:space-between;gap:18px;border:1px solid #d7dce4;padding:10px 15px;border-radius:99px;color:#25354d;background:#fff;text-decoration:none;font-size:14px;line-height:1.2;min-height:42px;transition:background .2s,border .2s}
+.skb-faq-link:hover{background:#e8f0fd;border-color:#bbd1f6}
+.skb-faq-link span{font-size:19px;line-height:1;transition:transform .22s}
+.skb-faq-link:hover span{transform:translateX(3px)}
+.skb-faq-list{display:grid;gap:8px;min-width:0}
+.skb-faq .faq-item{min-width:0;margin:0;border:1px solid #e2e5e9;border-radius:13px;background:#fff;overflow:hidden;transition:background .2s,border .2s}
+.skb-faq .faq-item[open]{background:#eaf2ff;border-color:#cddff8}
+.skb-faq .faq-item summary{display:flex;align-items:center;justify-content:space-between;gap:16px;list-style:none;padding:17px 19px;cursor:pointer;color:#20242a;font:400 16px/1.35 Onest,Arial,sans-serif;min-height:65px}
+.skb-faq .faq-item summary::-webkit-details-marker{display:none}
+.skb-faq .faq-item summary::marker{content:''}
+.skb-faq .faq-item[open] summary{color:#244b89}
+.skb-faq .faq-toggle{display:grid;place-items:center;position:relative;flex:0 0 31px;width:31px;height:31px;border:1px solid #e1e5eb;background:#f5f6f7;border-radius:50%;color:#526071;transition:background .2s,color .2s,border .2s}
+.skb-faq .faq-toggle::before,.skb-faq .faq-toggle::after{content:'';position:absolute;inset:50% auto auto 50%;translate:-50% -50%;background:currentColor;border-radius:2px}
+.skb-faq .faq-toggle::before{width:11px;height:1.5px}
+.skb-faq .faq-toggle::after{width:1.5px;height:11px;transition:scale .18s}
+.skb-faq .faq-item[open] .faq-toggle{background:#c9dfff;color:#2e61ab;border-color:#bad3f8}
+.skb-faq .faq-item[open] .faq-toggle::after{scale:1 0}
+.skb-faq .faq-answer{margin:0;padding:0 60px 20px 19px;color:#43546b;font:400 14px/1.55 Onest,Arial,sans-serif;text-wrap:pretty}
+.skb-faq .faq-item[open] .faq-answer{animation:skb-faq-enter .26s ease both}
+.skb-faq :focus-visible{outline:2px solid #477fdb;outline-offset:3px}
+.skb-faq summary:focus-visible{outline-offset:-4px;border-radius:11px}
+@keyframes skb-faq-enter{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:none}}
+@media (max-width:900px){.skb-faq.faq-section{padding:55px 16px 70px}.skb-faq-inner{grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:22px}.skb-faq-side h2{font-size:36px}.skb-faq-contact p{font-size:14px}.skb-faq .faq-item summary{padding:14px 15px;font-size:15px;min-height:60px}.skb-faq .faq-answer{padding:0 42px 17px 15px;font-size:13px}}
+@media (max-width:680px){.skb-faq.faq-section{padding:45px 16px 60px}.skb-faq-inner{grid-template-columns:1fr;gap:22px}.skb-faq-side{gap:12px;padding:0}.skb-faq-side h2{font-size:34px}.skb-faq-contact{margin:0;gap:10px;max-width:100%}.skb-faq-link{font-size:13px;min-height:40px}.skb-faq .faq-item summary{gap:10px}.skb-faq .faq-answer{padding-right:17px}}
+@media (prefers-reduced-motion:reduce){.skb-faq *{animation:none!important;transition:none!important}}
+</style>
+<section class="faq-section skb-faq" id="faq" aria-labelledby="faq-title">
+  <div class="skb-faq-inner">
+    <div class="skb-faq-side">
+      <h2 id="faq-title">Частые <em>вопросы.</em></h2>
+      <div class="skb-faq-contact">
+        <p>Не нашли свой вопрос? Разберём его на&nbsp;встрече с&nbsp;командой продукта.</p>
+        <a class="skb-faq-link" href="#contacts">Задать вопрос <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="skb-faq-list">
+      <details class="faq-item" name="faq" open>
+    <summary>Какие виды договоров можно оформить в&nbsp;электронном формате?<span class="faq-toggle" aria-hidden="true"></span></summary>
+    <p class="faq-answer">Современные технологии позволяют сопровождать широкий перечень регистрационных действий, включая&nbsp;ипотечные операции, договоры долевого участия, переход права собственности и другие акты, требующие внесения сведений в&nbsp;ЕГРН.</p>
+  </details>
+  <details class="faq-item" name="faq">
+    <summary>Для&nbsp;чего нужен мониторинг объектов недвижимости?<span class="faq-toggle" aria-hidden="true"></span></summary>
+    <p class="faq-answer">Чтобы своевременно получить данные об&nbsp;изменениях характеристик, появлении обременений, корректировке кадастровой стоимости, актуализировать информацию по&nbsp;аренде.</p>
+  </details>
+  <details class="faq-item" name="faq">
+    <summary>Чем полезен сервис СКБ Ключи?<span class="faq-toggle" aria-hidden="true"></span></summary>
+    <p class="faq-answer">Решение помогает организовать передачу помещений покупателям: например, клиент сможет записаться на&nbsp;приемку, а застройщик — сформировать акты дефектовки.</p>
+  </details>
+  <details class="faq-item" name="faq">
+    <summary>Насколько безопасен электронный документооборот?<span class="faq-toggle" aria-hidden="true"></span></summary>
+    <p class="faq-answer">Пересылка и хранение данных осуществляются с&nbsp;применением современных механизмов защиты информации, что обеспечивает высокий уровень надежности и сохранности сведений.</p>
+  </details>
+  <details class="faq-item" name="faq">
+    <summary>Чем цифровая платформа СКБ Техно отличается от&nbsp;отдельных программных продуктов?<span class="faq-toggle" aria-hidden="true"></span></summary>
+    <p class="faq-answer">Вместо&nbsp;набора несвязанных инструментов пользователи получают комплексную среду, в&nbsp;которой подписание документов, оформление прав, передача объектов и контроль информации работают как единый механизм.</p>
+  </details>
+    </div>
+  </div>
+</section>
